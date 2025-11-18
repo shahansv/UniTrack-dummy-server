@@ -1,0 +1,67 @@
+{
+  "myCollege": [
+    {
+      "id": "2924",
+      "collegeName": "Sun Yat-Sen University",
+      "collegeCountry": "China",
+      "collegeDomain": "mail2.sysu.edu.cn",
+      "collegeWebsite": "https://sysu.edu.cn",
+      "status": "Accepted",
+      "courseName": "BBA"
+    },
+    {
+      "id": "7b5e",
+      "collegeName": "Kharkiv National University",
+      "collegeCountry": "Ukraine",
+      "collegeDomain": "student.karazin.ua",
+      "collegeWebsite": "https://karazin.ua",
+      "status": "Rejected",
+      "courseName": "BCA"
+    },
+    {
+      "id": "eae8",
+      "collegeName": "Engineering Institute of Technology",
+      "collegeCountry": "Australia",
+      "collegeDomain": "student.eit.edu.au",
+      "collegeWebsite": "https://www.eit.edu.au/",
+      "status": "Accepted",
+      "courseName": "M Tech Computer Science"
+    },
+    {
+      "id": "a2a5",
+      "collegeName": "IÉSEG School of Management",
+      "collegeCountry": "France",
+      "collegeDomain": "ieseg.fr",
+      "collegeWebsite": "https://ieseg.fr",
+      "status": "Applied",
+      "courseName": "MBA"
+    },
+    {
+      "id": "8107",
+      "collegeName": "West Herts College",
+      "collegeCountry": "United Kingdom",
+      "collegeDomain": "student.westherts.ac.uk",
+      "collegeWebsite": "https://westherts.ac.uk",
+      "courseName": "MCA",
+      "status": "Interview"
+    },
+    {
+      "id": "e8c2",
+      "collegeName": "Engineering Institute of Technology",
+      "collegeCountry": "Australia",
+      "collegeDomain": "student.eit.edu.au",
+      "collegeWebsite": "https://www.eit.edu.au/",
+      "courseName": "B Tech Computer Science",
+      "status": "Applied"
+    },
+    {
+      "id": "f903",
+      "collegeName": "Centro Universitário Barao de Maua",
+      "collegeCountry": "Brazil",
+      "collegeDomain": "baraodemaua.br",
+      "collegeWebsite": "http://www.baraodemaua.br/",
+      "courseName": "Bsc Computer Science",
+      "status": "Interview"
+    }
+  ]
+}
